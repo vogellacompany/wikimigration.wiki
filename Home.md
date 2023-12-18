@@ -1,4 +1,5 @@
 === Overall example ===
+
 This example shows how the version of a plug-in reacts to changes (indicated in parenthesis) in the context of different development stream. Both the text and the diagram illustrate the same example.
 
 <pre>
