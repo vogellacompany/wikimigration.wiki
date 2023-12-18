@@ -21,5 +21,6 @@ Maintenance stream after 1.1.0
  The plug-in ships as 1.1.1
 
 
-<pre><code>
+</code></pre>
+
 [[Image:Plugin-versioning-fig1.jpg]]
