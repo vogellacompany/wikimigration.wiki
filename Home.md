@@ -2,7 +2,7 @@
 
 This example shows how the version of a plug-in reacts to changes (indicated in parenthesis) in the context of different development stream. Both the text and the diagram illustrate the same example.
 
-<pre>
+<pre><code>
 First development stream
  - 1.0.0
 
@@ -20,5 +20,6 @@ Maintenance stream after 1.1.0
  - 1.1.1
  The plug-in ships as 1.1.1
 
-</pre>
+
+<pre><code>
 [[Image:Plugin-versioning-fig1.jpg]]
